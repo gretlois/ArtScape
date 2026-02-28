@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>ArtSpace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylegallery.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="collection-page">
+    <header class="main-header collection-header">
+        <nav class="nav-bar">
+            <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <a class="nav-brand" href="index.html">ArtScape</a>
+            <div class="mobile-menu">
+                <div class="nav-left">
+                    <a href="index.html">HOME</a>
+                    <a href="about.html">ABOUT US</a>
+                </div>
+                <div class="nav-right">
+                    <a href="gallery.html">COLLECTION</a>
+                    <a href="inquiry.html">INQUIRE</a>
+                </div>
+            </div>
+        </nav>
+    </header>   
+
+
+    <div class="container">
+        <div class="page page0">
+            <h1 class="page-title">International Paintings</h1>
+            <div class="intro-layout">
+                <div class="intro-side intro-left">
+                    <img src="img/left homepage.jpg" alt="leftpainting">
+                    <p>
+                        Leonardo da Vinci was a renowned Italian artist, inventor, and scientist of the Renaissance. 
+                        He is best known for iconic paintings such as the Mona Lisa and The Last Supper, which showcase his mastery of realism, 
+                        detail, and human emotion.
+                    </p>
+                </div>
+
+                <div class="intro-center">
+                    <img src="img/mona.png" alt="Mona Lisa center artwork">
+                </div>
+
+                <div class="intro-side intro-right">
+                    <p>
+                      Beyond art, Leonardo was deeply curious about science and technology. He studied anatomy, engineering, and nature,
+                      screating detailed sketches and inventions that were far ahead of his time, making him one of history’s greatest geniuses. 
+                    </p>
+                    <img src="img/right homepage.jpg" alt="rightpainting">
+                </div>
+            </div>
+        </div>
+        <!-- Page 1 -->
+        <section class="page page1">
+            <div class="cards">
+                <div class="card">
+                    <img src="img/night-watch-photo-u3.jpg" 
+                        alt="night-watch-photo" 
+                        onclick="openModal(
+                            this.src, 
+                            'The Night Watch', 
+                            'A monumental Baroque masterpiece, The Night Watch captures the dynamic energy of a civic militia in motion. Rembrandt’s dramatic use of light and shadow transforms a group portrait into a vivid  scene of action and leadership.'
+                        )" />  
+                    <div class="card-header">
+                        <h1>The Night Watch</h1>
+                        <h2>Artist: Rembrandt</h2>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/nighthawks-photo-u3.jpg" alt="nighthawks-photo" 
+                        onclick="openModal(
+                            this.src, 
+                            'Nighthawks', 
+                            'Hopper’s Nighthawks portrays the quiet isolation of urban life, with figures gathered in a late-night diner under stark fluorescent light. Its haunting stillness and cinematic composition embody modern loneliness and introspection. '
+                        )"/>
+                    <div class="card-header">
+                        <h1>Nighthawks</h1>
+                        <h2>Artist: Edward Hopper</h2>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/the-ninth-wave-photo-u1.jpg" alt="ninthwave-photo" 
+                        onclick="openModal(
+                            this.src, 
+                            'The Ninth Wave', 
+                            'Aivazovsky’s The Ninth Wave shows shipwreck survivors clinging to wreckage as the sea’s largest wave approaches. The glowing sunrise offers hope amid chaos, making it a dramatic meditation on struggle and salvation. '
+                        )"/>
+                    <div class="card-header">
+                        <h1>The Ninth Wave</h1>
+                        <h2>Artist: Ivan Aivazovsky</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Page 2 -->
+        <section class="page page2">
+            <div class="cards">
+                <div class="card">
+                    <img src="img/the-great-wave-off-kanagawa-photo-u2.jpg" alt="greatwave-photo"
+                        onclick="openModal(this.src, 'The Great Wave off Kanagawa', 'One of the most famous works of Japanese ukiyo-e, The Great Wave depicts towering waves threatening boats beneath Mount Fuji. Its bold lines and striking composition symbolize both nature\'s power and human resilience.')" />
+                    <div class="card-header">
+                        <h1>The Great of Kanagawa</h1>
+                        <h2>Artist: Katsushika Hokusai</h2>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/the-starry-night-photo-u4.jpg" alt="starrynight-photo"
+                        onclick="openModal(this.src, 'The Starry Night', 'A timeless masterpiece of swirling skies and radiant stars, The Starry Night captures Van Gogh\'s emotional intensity and poetic vision of the night. Its bold brushstrokes and vivid contrasts embody both turbulence and tranquility, making it one of the most celebrated works in modern art.')" />
+                    <div class="card-header">
+                        <h1>The Starry Night</h1>
+                        <h2>Artist: Vincent van Gogh</h2>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/flaming-june-photo-u1.jpg" alt="flamingjune-photo"
+                        onclick="openModal(this.src, 'Flaming June', 'A radiant vision of repose, Flaming June depicts a sleeping woman bathed in golden-orange drapery, glowing with warmth and serenity. Leighton\'s masterful use of color and light makes this work a timeless symbol of beauty, tranquility, and classical grace.')" />
+                    <div class="card-header">
+                        <h1>Flaming June</h1>
+                        <h2>Artist: Sir Frederic Leighton</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Page 3-->
+        <section class="page page3">
+            <div class=" cards">
+                <div class="card">
+                        <img src="img/napoleon-crossing-the-alps-photo-u1.jpg" alt="napoelon-photo"
+                            onclick="openModal(this.src, 'Napoleon Crossing the Alps', 'A dramatic neoclassical painting showing Napoleon on a rearing horse, cloaked in authority and determination, symbolizing his power and the myth of heroic leadership as he leads his army through the treacherous Alpine pass.')" />
+                        <div class="card-portrait-header">
+                            <h1>Napoleon Crossing the Alps</h1>
+                            <h2>Artist: Jacques-Louis David</h2>
+                        </div>
+                </div>
+
+                <div class="card">
+                        <img src="img/wanderer-above-the-sea-of-fog-photo-u1.jpg" alt="wanderer-photo" 
+                        onclick="openModal(this.src, 'Wanderer above the Sea of Fog', 'A quintessential Romantic image of a lone figure standing atop a rocky peak, gazing into a vast, fog-shrouded landscape—capturing themes of solitude, contemplation, and the sublime power of nature.')" />
+                        <div class="card-portrait-header">
+                            <h1>Wanderer above the Sea of Fog</h1>
+                            <h2>Artist: Caspar David Friedrich</h2>
+                        </div>
+                </div>
+
+                <div class="card">
+                        <img src="img/girl-with-a-pearl-earring-photo-u3.jpg" alt="girl-photo"
+                        onclick="openModal(this.src, 'Girl with a Pearl Earring', 'Often called the Mona Lisa of the North, this intimate portrait depicts a young woman turning toward the viewer, her luminous pearl earring and soft gaze evoking mystery, elegance, and timeless beauty.')" />
+                        <div class="card-portrait-header">
+                            <h1>Girl with a Pearl Earring</h1>
+                            <h2>Artist: Johannes Vermeer</h2>
+                        </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 4 -->
+        <section class="page page4">
+            <h1 class="page-title">Local Paintings</h1>
+            <div class="intro-layout">
+                <div class="intro-side intro-left">
+                    <img src="img/left side homepage.jpg" alt="Local painting left">
+                    <p>
+                        Fernando Amorsolo was one of the most celebrated Filipino artists and is known as the country’s 
+                        “Grand Old Man of Art.” He became famous for his bright, sunlit paintings that beautifully captured rural 
+                         Philippine life, traditional customs, and natural landscapes.
+                    </p>
+                </div>
+
+                <div class="intro-center">
+                    <img src="img/localhomepage.png" alt="Local Paintings centerpiece">
+                </div>
+
+                <div class="intro-side intro-right">
+                    <p>
+                        His works often portray farmers, women, and everyday scenes filled with warmth and optimism. Through his 
+                        mastery of light and color, Amorsolo helped shape Filipino identity in art and remains one of the most 
+                        influential painters in Philippine history. 
+                    </p>
+                    <img src="img/rightside homepage.jpg" alt="Local painting right">
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 5 -->
+        <section class="page page5">
+            <div class="cards">
+                <div class="card">
+                    <img src="img/spolarium.jpg" alt="spolarium-jpg"
+                        onclick="openModal(this.src, 'Spolarium', 'Painted by Juan Luna and displayed at the National Museum of Fine Arts, this masterpiece shows fallen gladiators being dragged away in a Roman arena. It symbolizes oppression and the suffering of the Filipino people under colonial rule.')" />
+                    <div class="card-header">
+                        <h1>Spoliarium</h1>
+                        <h2>Artist: Juan Luna</h2>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/planting rice.jpg" alt="plantingrice-img"
+                        onclick="openModal(this.src, 'Planting Rice', 'Also by Fernando Amorsolo, this artwork illustrates farmers planting rice under warm sunlight. It celebrates Filipino hard work, agricultural life, and harmony with nature.')" />
+                    <div class="card-header">
+                        <h1>Planting Rice</h1>
+                        <h2>Artist: Fernando Amorsolo</h2>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/Las Virgenes Cristianas Expuestas al Populacho.jpg" alt="las virgenes-img"
+                        onclick="openModal(this.src, 'Las Virgenes Cristianas Expuestas al Populacho', 'Created by Félix Resurrección Hidalgo, this painting portrays defenseless Christian virgins exposed to a hostile crowd. It reflects themes of suffering and injustice, symbolizing oppression during colonial times.')" />
+                    <div class="card-header">
+                        <h1 class="long-title">Las Virgenes Cristianas Expuestas al Populacho</h1>
+                        <h2>Artist: Félix Resurrección Hidalgo</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 6 -->
+        <section class="page page6">
+            <div class="cards">
+                <div class="card">
+                    <img src="img/hope in the ruins of manila.png" alt="hope in the manila-img"
+                        onclick="openModal(this.src, 'Hope in the Ruins of Manila', 'Painted by Fernando Amorsolo, this artwork shows a young woman standing among the destroyed buildings of Manila after World War II. Despite the devastation, the bright sunlight symbolizes hope, resilience, and the Filipino spirit rising from tragedy.')" />
+                    <div class="card-header">
+                        <h1>Hope in the Ruins of Manila</h1>
+                        <h2>Artist: Fernando Amorsolo</h2>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/the blood compact.png" alt="thebloodcompact-img"
+                        onclick="openModal(this.src, 'The Blood Compact', ' Painted by Juan Luna, this artwork depicts the historic Sandugo between Datu Sikatuna and Miguel López de Legazpi. It represents friendship and agreement between Filipinos and Spaniards.')" />
+                    <div class="card-header">
+                        <h1>The Blood Compact</h1>
+                        <h2>Artist: Juan Luna</h2>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/fruit garther.jpg" alt="fruitgather-img"
+                        onclick="openModal(this.src, 'Fruit Gatherer', 'Another work by Fernando Amorsolo, this painting shows a Filipina woman harvesting fruits in a bright rural setting. It highlights the beauty of countryside life and the dignity of simple labor.')" />
+                    <div class="card-header">
+                        <h1>Fruit Gatherer</h1>
+                        <h2>Artist: Fernando Amorsolo</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 7 -->
+        <section class="page page7">
+            <div class="cards">
+                <div class="card">
+                    <img src="img/espana y filipinas portrait.jpg" alt="espanay-img"
+                        onclick="openModal(this.src, 'España y Filipinas', 'Painted by Juan Luna and housed in the Lopez Memorial Museum, this piece shows two women symbolizing Spain and the Philippines walking together. It represents colonial ties and the relationship between the two nations.')" />
+                    <div class="card-header">
+                        <h1>España y Filipinas</h1>
+                        <h2>Artist: Juan Luna</h2>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="img/madonna of the slums portrait.png" alt="madonna-img"
+                        onclick="openModal(this.src, 'Madonna of the Slums', 'Created by Vicente Manansala and part of the National Museum of the Philippines collection, this painting portrays a mother and child in an urban poor setting. It combines religious imagery with social realism, highlighting poverty and compassion.')" />
+                    <div class="card-header">
+                        <h1>Madonna of the Slums</h1>
+                        <h2>Artist: Vicente Manansala</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+<!-- MODAL -->
+<div id="modal" class="modal" onclick="closeModal()">
+  <div class="modal-content" onclick="event.stopPropagation()">
+    <span class="close-btn" onclick="closeModal()">×</span>
+
+    <img id="modalImg" src="" alt="Artwork">
+    <h2 id="modalTitle"></h2>    
+    <P id="modalDesc"></p>
+  </div>
+</div>
+
+
+ <script src="main.js"></script>
+</body>
+
+</html>
+
